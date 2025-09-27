@@ -1,0 +1,22 @@
+.table-container {
+  max-height: 400px;   /* vertical scroll */
+  overflow-y: auto;
+  overflow-x: auto;    /* horizontal scroll */
+}
+
+/* Sticky header */
+.sticky-header th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  white-space: nowrap;
+}
+
+/* Sticky first column */
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background-color: #f8f9fa;
+  z-index: 4;
+  font-weight: bold;
+}

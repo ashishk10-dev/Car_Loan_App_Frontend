@@ -1,0 +1,77 @@
+/* Main wrapper: removes outer scroll */
+.custom-table-wrapper {
+  max-height: 70vh;              /* take up screen height */
+  overflow-y: auto;
+  overflow-x: auto;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+/* Sticky header */
+.custom-table-wrapper thead th {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #0d6efd !important; /* Bootstrap primary */
+  color: #fff !important;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  padding: 12px;
+  border-bottom: 2px solid #dee2e6;
+}
+
+/* Sticky first column (Customer ID) */
+.custom-table-wrapper th:first-child,
+.custom-table-wrapper td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 6;                     /* above normal cells */
+  background: #f8f9fa;             /* subtle gray */
+  font-weight: 600;
+  border-right: 1px solid #dee2e6;
+}
+
+/* Column sizing for better horizontal scroll */
+.custom-table-wrapper td,
+.custom-table-wrapper th {
+  min-width: 120px;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+
+/* Wider email column */
+.custom-table-wrapper td.text-break {
+  min-width: 220px;
+  word-break: break-word;
+}
+
+/* Action column wider */
+.custom-table-wrapper td:last-child,
+.custom-table-wrapper th:last-child {
+  min-width: 150px;
+}
+
+/* Hover effect */
+.custom-table-wrapper tbody tr:hover {
+  background-color: #f8f9fa !important;
+  transition: background 0.2s ease-in-out;
+}
+
+/* Scrollbar styling */
+.custom-table-wrapper::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+.custom-table-wrapper::-webkit-scrollbar-thumb {
+  background: #adb5bd;
+  border-radius: 5px;
+}
+.custom-table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #6c757d;
+}
